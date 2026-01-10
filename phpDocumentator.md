@@ -8,3 +8,5 @@
 `./phpDocumentator -d katalogKlas mojaDokumentacja`
 
 ## Wynik
+
+<img width="677" height="512" alt="image" src="https://github.com/user-attachments/assets/84400689-672f-426a-af7f-dcd60dd1b304" />
