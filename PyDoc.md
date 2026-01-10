@@ -20,3 +20,5 @@
 `python3 -m pydoc -w MojModul/MojaKlasa`
 
 ## Wynik
+
+<img width="478" height="750" alt="image" src="https://github.com/user-attachments/assets/dc284efe-1b19-43b6-81e3-92c0feed7be5" />
