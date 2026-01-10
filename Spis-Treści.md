@@ -1,4 +1,4 @@
-[JavaDoc](wiki/JavaDoc) dla języka Java tworzy witrynę dokumentacji <br>
+[JavaDoc](https://github.com/MichalMZSE/zse-docs-gh/wiki/JavaDoc) dla języka Java tworzy witrynę dokumentacji <br>
 
 PyDoc dla języka Python tworzy dokument HTML lub Python'owski plik pomocy terminalowej <br>
 
