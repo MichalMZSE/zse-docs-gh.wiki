@@ -13,4 +13,4 @@
 
 ## Wynik
 
-<img width="2535" height="1239" alt="image" src="https://github.com/user-attachments/assets/41810b03-24cf-49e2-b2d1-7b79eed47c2f" />
+<img width="1122" height="1194" alt="image" src="https://github.com/user-attachments/assets/6b3db7ad-4e23-42de-8e61-6ea0ce332edb" />
