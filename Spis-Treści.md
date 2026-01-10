@@ -4,4 +4,4 @@
 
 [Sphinx](https://github.com/MichalMZSE/zse-docs-gh/wiki/sphinx) dla języka Python tworzy witrynę dokumentacji <br>
 
-[phpDocumenter](https://github.com/MichalMZSE/zse-docs-gh/wiki/phpDocumenter) dla języka PHP tworzy witrynę dokumentacji <br>
+[phpDocumentator](https://github.com/MichalMZSE/zse-docs-gh/wiki/phpDocumentator) dla języka PHP tworzy witrynę dokumentacji <br>
