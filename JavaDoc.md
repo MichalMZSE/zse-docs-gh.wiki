@@ -12,4 +12,5 @@
 `javadoc *.java`
 
 ## Wynik
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+
+<img width="2535" height="1239" alt="image" src="https://github.com/user-attachments/assets/41810b03-24cf-49e2-b2d1-7b79eed47c2f" />
